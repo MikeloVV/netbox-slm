@@ -7,10 +7,10 @@ name = "netbox-slm"
 dynamic = ["version"]
 description = "Software Lifecycle Management Netbox Plugin"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = { text = "Apache-2.0" }
 authors = [
-    {name = "ICTU", email = "open-source-projects@ictu.nl"},
+    {name = "MikeloVV", email = "mikhail.voronov@gmail.com"},
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
@@ -46,9 +46,7 @@ ci = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ICTU/netbox_slm/"
-Changelog = "https://github.com/ICTU/netbox_slm/blob/master/CHANGELOG.md"
-Issues = "https://github.com/ICTU/netbox_slm/issues/"
+Homepage = "https://github.com/MikeloVV/netbox-slm/"
 
 [tool.setuptools.dynamic]
 version = {attr = "netbox_slm.__version__"}
